@@ -15,26 +15,11 @@ Hi, I’m Yechen Yu, a third-year undergraduate student in Information and Compu
 
 My current research interests lie primarily in:
 
-- Knowledge Editing
+- Agentic Video Reasoning
 
-- Learning to Hash and its applications
-
-- Spatio-temporal Modeling
+- Time Series Forcasting
 
 I am also open to **collaboration opportunities**—please feel free to reach out!
-
-
-<br>
-
-# 🔬 Research Skills
-
-- **Research Experience**: Participated in the replication and improvement of deep learning models, as well as the deployment and fine-tuning of large language models, with experience connecting theoretical analysis to empirical validation.
-
-- **Algorithm & Implementation**: ICPC Hubei Provincial runner-up; gold at the Xi'an and Wuhan invitation contests; bronze at three ICPC regionals (Hong Kong, Chengdu, Wuhan). Implemented the full training pipeline for small-scale language models, from pre-training to supervised fine-tuning (SFT), enabling basic conversational capability.
-
-- **Theoretical Analysis**: Conducted theoretical analysis within the Performer framework and explored derivations related to hashing methods, including Spectral Hashing, LSH, and ADSH.
-
-- **English proficiency**: I have passed the CET-4 and CET-6 examinations. I possess experience in independently drafting academic papers and maintain a daily habit of reading scholarly literature.
 
 <br>
 
@@ -154,17 +139,6 @@ Specialized in graph algorithms, data structures, and competitive programming op
 - **National Scholarship (China)** ×1
 - **Merit Student of Wuhan University of Technology** ×1
 
-<br>
-
-# 💻 Projections
-
-## MiniMind (LLM Built from Scratch)
-
-- **Model Architecture:** Developed a **LLaMA-like** language model from scratch using **PyTorch**, implementing core architectural components including **RoPE** (Rotary Positional Embeddings), **RMSNorm**, and **SwiGLU** activation functions.
-
-- **Training Pipeline:** Engineered an end-to-end training pipeline encompassing both **Pretraining** on raw text and **Supervised Fine-Tuning (Full SFT)** for instruction following.
-
-- **Inference Optimization:** Deployed a text generation script featuring **KV Cache** optimization for reduced latency and integrated **Top-p/Temperature** sampling for diverse, streaming responses.
 
 <br>
 
