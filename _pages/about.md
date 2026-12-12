@@ -95,8 +95,6 @@ I am also open to **collaboration opportunities**—please feel free to reach ou
 </div>
 </div>
 
-
-
 <br>
 
 # 🏆 Honors & Awards
@@ -107,7 +105,6 @@ I am also open to **collaboration opportunities**—please feel free to reach ou
 🥈 Hubei Provincial Runner-up \
 🥇 Gold Medalist (Xi'an & Wuhan Invitation Contests) \
 🥉 Regional Bronze Medalist (Hong Kong, Chengdu, Wuhan) \
-Demonstrated strong problem-solving skills in algorithms and data structures, with a particular focus on graph theory and advanced data structures. At the Hong Kong regional and the CCPC Zhengzhou regional, held the highest Codeforces rating on the team when awarded.
 
 - **CCPC China Collegiate Programming Contest** \
 🥉 Zhengzhou Regional Bronze Medalist
@@ -119,21 +116,11 @@ Honorable Mention
 🥈 Individual Second Prize \
 🥈 Team Second Prize (Ranked 1st within the team)
 
-
-- **CCF Certified Software Professional (CSP)** \
-🔹 Score: 300 \
-Ranked in the Top 3% nationwide (40th CCF CSP examination).
-
-
 - **RAICOM Robotics Development Competition 2025** \
 🥇 National Final – Programming Skills Track \
-Achieved **full score**, demonstrating excellence in algorithmic implementation and engineering robustness.
-
 
 - **Codeforces** \
 🔹 Max Rating: [<span style="color: blue;">**1777**</span>](https://codeforces.com/profile/TheEndd) \
-Specialized in graph algorithms, data structures, and competitive programming optimization. \
-👉 Contest template: [GitHub Repository](https://github.com/QAQYYC/ACM-Template)
 
 ## Honors & Scholarships
 - **National Scholarship (China)** ×1
