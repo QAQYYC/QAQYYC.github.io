@@ -104,7 +104,7 @@ I am also open to **collaboration opportunities**—please feel free to reach ou
 - **ICPC International Collegiate Programming Contest** \
 🥈 Hubei Provincial Runner-up \
 🥇 Gold Medalist (Xi'an & Wuhan Invitation Contests) \
-🥉 Regional Bronze Medalist (Hong Kong, Chengdu, Wuhan) \
+🥉 Regional Bronze Medalist (Hong Kong, Chengdu, Wuhan) 
 
 - **CCPC China Collegiate Programming Contest** \
 🥉 Zhengzhou Regional Bronze Medalist
@@ -117,10 +117,10 @@ Honorable Mention
 🥈 Team Second Prize (Ranked 1st within the team)
 
 - **RAICOM Robotics Development Competition 2025** \
-🥇 National Final – Programming Skills Track \
+🥇 National Final – Programming Skills Track 
 
 - **Codeforces** \
-🔹 Max Rating: [<span style="color: blue;">**1777**</span>](https://codeforces.com/profile/TheEndd) \
+🔹 Max Rating: [<span style="color: blue;">**1777**</span>](https://codeforces.com/profile/TheEndd)
 
 ## Honors & Scholarships
 - **National Scholarship (China)** ×1
